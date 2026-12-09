@@ -131,6 +131,7 @@ ServerTune includes a full Discord integration for server notifications and perf
 ## Links
 
 - **Discord** - <https://discord.gg/UHccj8G67b>
+- **Modrinth** (Updated) - <https://modrinth.com/plugin/servertune>
 
 Bug reports should include your Paper and Java versions, `/optimizer status` output, which modules are enabled, and the full stack trace if there is one. For performance complaints include `/optimizer debug` the fastest way to tell whether the cost is ServerTune's.
 
