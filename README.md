@@ -120,14 +120,6 @@ ServerTune includes a full Discord integration for server notifications and perf
 | **WEBHOOK** | Uses Discord webhook URL. Simple, no bot account needed. |
 | **BOT** | Uses Discord Bot REST API. Requires bot token and channel ID. Supports richer formatting. |
 
-## Performance & Safety
-
-- ### **Self-monitoring.** 
-
-- ### **Fallback.** 
-
-- ### **Recommendations**
-
 ## Links
 
 - **Discord** - <https://discord.gg/UHccj8G67b>
